@@ -43,3 +43,6 @@ This first version intentionally keeps updates simple: edit `data/mysteries.json
 Website deployed successfully using GitHub Pages.
 Explore mysteries, solve puzzles, and test your knowledge through interactive quizzes.
 Project includes a gallery, mystery stories, and interactive quizzes.
+## Technologies Used
+
+HTML, CSS, and JavaScript.
