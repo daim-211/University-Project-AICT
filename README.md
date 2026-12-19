@@ -42,3 +42,4 @@ This first version intentionally keeps updates simple: edit `data/mysteries.json
 - Add your name, roll number and class details if your assignment requires them.
 Website deployed successfully using GitHub Pages.
 Explore mysteries, solve puzzles, and test your knowledge through interactive quizzes.
+Project includes a gallery, mystery stories, and interactive quizzes.
