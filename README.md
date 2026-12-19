@@ -52,3 +52,6 @@ This website is hosted using GitHub Pages.
 ## Project Purpose
 
 Created as a university project to explore web development and interactive learning.
+## Status
+
+The Mystery Museum website is live and accessible through GitHub Pages.
