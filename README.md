@@ -41,3 +41,4 @@ This first version intentionally keeps updates simple: edit `data/mysteries.json
 - Check facts and update references from reliable sources before publishing. The starter text is educational copy, not a substitute for source citations.
 - Add your name, roll number and class details if your assignment requires them.
 Website deployed successfully using GitHub Pages.
+Explore mysteries, solve puzzles, and test your knowledge through interactive quizzes.
