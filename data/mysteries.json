@@ -1,0 +1,110 @@
+[
+  {
+    "id": "bermuda-triangle",
+    "title": "The Bermuda Triangle",
+    "category": "Unsolved stories",
+    "status": "Partially explained",
+    "year": "Modern reports",
+    "location": "North Atlantic Ocean",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85",
+    "summary": "A region of the western North Atlantic surrounded by stories of missing ships and aircraft.",
+    "overview": "The Bermuda Triangle is commonly described as an area between Florida, Bermuda and Puerto Rico. Stories about unusual disappearances made it famous, but the boundaries are not official and the region is heavily travelled.",
+    "evidence": "Researchers have pointed to ordinary explanations for many incidents, including severe weather, navigational errors, equipment problems and the large volume of traffic. Some popular stories also contain inaccurate or incomplete details.",
+    "statusText": "There is no reliable evidence that the region has supernatural properties. Individual incidents can have different explanations, and not every historical account is fully documented.",
+    "facts": [
+      "It is not an officially defined geographic region.",
+      "Tropical storms can affect parts of the area.",
+      "Many ships and aircraft cross the region safely."
+    ]
+  },
+  {
+    "id": "lost-city-atlantis",
+    "title": "The Lost City of Atlantis",
+    "category": "Ancient legends",
+    "status": "Unverified legend",
+    "year": "Ancient Greece",
+    "location": "Unknown",
+    "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85",
+    "summary": "A legendary island civilization described by the ancient Greek philosopher Plato.",
+    "overview": "Atlantis appears in two dialogues by Plato, written more than two thousand years ago. He described a powerful island society that eventually sank beneath the sea. The story has inspired centuries of debate and imagination.",
+    "evidence": "No archaeological evidence has established Atlantis as a real civilization matching Plato’s account. Some researchers interpret the story as a philosophical tale; others have suggested that real disasters may have inspired parts of it.",
+    "statusText": "Atlantis remains an unverified legend rather than a confirmed archaeological discovery.",
+    "facts": [
+      "The earliest known written account is by Plato.",
+      "Its exact location is not established.",
+      "Many proposed locations remain speculative."
+    ]
+  },
+  {
+    "id": "loch-ness",
+    "title": "The Loch Ness Monster",
+    "category": "Unexplained reports",
+    "status": "Unverified",
+    "year": "Reports popular since 1930s",
+    "location": "Loch Ness, Scotland",
+    "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85",
+    "summary": "A famous creature said to inhabit a deep Scottish lake.",
+    "overview": "Stories of a mysterious animal in Loch Ness became internationally popular during the twentieth century. The creature is often nicknamed Nessie and is commonly imagined as a large, long-necked animal.",
+    "evidence": "Photographs and eyewitness accounts have attracted attention, but none has provided conclusive proof. Surveys of the loch have not established the presence of a large unknown animal. Misidentification, waves, floating objects and hoaxes may explain some reports.",
+    "statusText": "The monster has not been scientifically verified. The legend remains an important part of local popular culture.",
+    "facts": [
+      "Loch Ness is a large, deep freshwater lake.",
+      "The modern wave of interest grew in the 1930s.",
+      "No conclusive scientific evidence confirms Nessie."
+    ]
+  },
+  {
+    "id": "pyramids",
+    "title": "How Were the Pyramids Built?",
+    "category": "Ancient history",
+    "status": "Partially explained",
+    "year": "Old Kingdom of Egypt",
+    "location": "Giza, Egypt",
+    "image": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=1000&q=85",
+    "summary": "The engineering, planning and labour behind Egypt’s monumental pyramids.",
+    "overview": "The pyramids at Giza were built as royal tombs during Egypt’s Old Kingdom. Archaeological discoveries, workers’ settlements and ancient records help historians understand how large construction projects were organized.",
+    "evidence": "Evidence supports the use of skilled workers, quarrying, boats, ramps or other hauling systems, and careful surveying. Researchers continue to study the exact combination of methods used at different stages of construction.",
+    "statusText": "The pyramids are not unexplained supernatural structures. Much is understood about their purpose and builders, while some engineering details remain subjects of research.",
+    "facts": [
+      "The Great Pyramid was built for Pharaoh Khufu.",
+      "Workers’ settlements have been found near Giza.",
+      "The construction methods are studied using archaeology and engineering."
+    ]
+  },
+  {
+    "id": "stonehenge",
+    "title": "The Purpose of Stonehenge",
+    "category": "Ancient history",
+    "status": "Partially explained",
+    "year": "Neolithic and Bronze Age",
+    "location": "Wiltshire, England",
+    "image": "https://images.unsplash.com/photo-1599833975787-5e7b5c1b4c94?auto=format&fit=crop&w=1000&q=85",
+    "summary": "A prehistoric monument whose construction and changing uses continue to interest researchers.",
+    "overview": "Stonehenge is a prehistoric stone circle in southern England. It was built and modified over many centuries, with large stones transported and arranged in a carefully planned landscape.",
+    "evidence": "Archaeology connects the monument with burial, ceremonial activity and seasonal solar alignments. Its precise meaning to the communities who built and used it cannot be reduced to one simple explanation.",
+    "statusText": "Its broad archaeological context is understood, but the beliefs and exact purposes behind every phase remain debated.",
+    "facts": [
+      "Construction took place in several phases.",
+      "Some stones were transported over long distances.",
+      "The monument aligns with the solstices."
+    ]
+  },
+  {
+    "id": "voynich-manuscript",
+    "title": "The Voynich Manuscript",
+    "category": "Mysterious objects",
+    "status": "Unsolved",
+    "year": "15th-century manuscript",
+    "location": "Yale University Library, USA",
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85",
+    "summary": "An illustrated medieval manuscript written in a script that has not been convincingly deciphered.",
+    "overview": "The Voynich Manuscript is an illustrated codex containing unfamiliar writing and drawings of plants, diagrams and other subjects. It is named after the bookseller Wilfrid Voynich, who brought it to wider attention in the early twentieth century.",
+    "evidence": "Scientific testing has helped date its parchment to the early fifteenth century. Many proposed readings have been published, but no interpretation has gained broad scholarly acceptance.",
+    "statusText": "Its text remains undeciphered. Claims that it is definitely a code, hoax or unknown language go beyond what the evidence can establish.",
+    "facts": [
+      "The manuscript is held by Yale University’s Beinecke Library.",
+      "Radiocarbon dating places its parchment in the 1400s.",
+      "Its writing has no accepted translation."
+    ]
+  }
+]
