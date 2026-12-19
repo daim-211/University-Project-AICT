@@ -1,0 +1,1 @@
+This folder is reserved for locally stored images. Current page photos use remote Unsplash image URLs. Replace them with properly licensed local images if required; update the image fields in data/mysteries.json and the CSS background URLs.
