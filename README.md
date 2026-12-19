@@ -49,3 +49,6 @@ HTML, CSS, and JavaScript.
 ## Deployment
 
 This website is hosted using GitHub Pages.
+## Project Purpose
+
+Created as a university project to explore web development and interactive learning.
