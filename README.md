@@ -46,3 +46,6 @@ Project includes a gallery, mystery stories, and interactive quizzes.
 ## Technologies Used
 
 HTML, CSS, and JavaScript.
+## Deployment
+
+This website is hosted using GitHub Pages.
