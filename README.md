@@ -97,3 +97,8 @@ The website includes interactive pages, mystery collections, image galleries, an
 - CSS
 - JavaScript
 - 
+## Future Improvements
+
+- Add more museum exhibits.
+- Improve website animations.
+- Add more interactive quizzes.
