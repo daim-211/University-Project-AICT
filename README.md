@@ -82,6 +82,10 @@ The Mystery Museum website is live and accessible through GitHub Pages.
 - Improve the gallery experience.
 - Enhance mobile responsiveness.
 ## Project Features
+## Project Purpose
+
+This project was created as part of the AICT university assignment.
+It provides an interactive Mystery Museum experience for visitors.
 
 The website includes interactive pages, mystery collections, image galleries, and quizzes.
 ## Technologies Used
