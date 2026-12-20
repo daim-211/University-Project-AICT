@@ -61,3 +61,11 @@ Created as a university project to explore web development and interactive learn
 ## Status
 
 The Mystery Museum website is live and accessible through GitHub Pages.
+## Website Pages
+
+- Home
+- About
+- Mystery Collection
+- Gallery
+- Quiz
+- Contact
