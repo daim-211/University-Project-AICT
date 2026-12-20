@@ -102,3 +102,7 @@ The website includes interactive pages, mystery collections, image galleries, an
 - Add more museum exhibits.
 - Improve website animations.
 - Add more interactive quizzes.
+## Acknowledgement
+
+This project was developed for a university assignment.
+Thanks to everyone who supported and guided this project.
