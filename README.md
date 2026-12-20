@@ -84,3 +84,9 @@ The Mystery Museum website is live and accessible through GitHub Pages.
 ## Project Features
 
 The website includes interactive pages, mystery collections, image galleries, and quizzes.
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- 
