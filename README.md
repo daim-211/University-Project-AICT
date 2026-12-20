@@ -47,7 +47,13 @@ Project includes a gallery, mystery stories, and interactive quizzes.
 
 HTML, CSS, and JavaScript.
 ## Deployment
+## How to Use
 
+1. Open the Mystery Museum homepage.
+2. Explore the mystery collections.
+3. Read interesting mystery stories.
+4. Attempt the interactive quiz.
+5. Explore the different sections of the website.
 This website is hosted using GitHub Pages.
 ## Project Purpose
 
