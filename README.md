@@ -69,3 +69,10 @@ The Mystery Museum website is live and accessible through GitHub Pages.
 - Gallery
 - Quiz
 - Contact
+## Future Improvements
+
+- Add more mystery stories.
+- Expand the quiz questions.
+- Improve the gallery experience.
+- Enhance mobile responsiveness.
+- 
